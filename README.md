@@ -25,7 +25,7 @@ Automated robotic manipulation with a repeatable Gazebo experiment, MoveIt 2 mot
 
 ## Tools 
 
-ROS 2 · MoveIt 2 · Gazebo · RViz · Nav2 · Python · Arduino · Robot kinematics · Robot programming · IssacSim · MuJoCo · ML · AI
+ROS 2 · MoveIt 2 · Gazebo · RViz · Nav2 · Python · Arduino · Robot kinematics · Robot programming · Isaac Sim · MuJoCo · ML · AI
 
 I develop hands-on robotics exercises to understand communication between ROS nodes, simulation, motion planning and the transition to physical robots.
 
