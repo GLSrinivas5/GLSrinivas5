@@ -10,10 +10,10 @@ I work at the intersection of robotics, mechanical engineering and artificial in
 
 | Research area | Current interests |
 | --- | --- |
-| Intelligent robotics | Robot kinematics, manipulation, sensorized grasping and motion planning |
+| Intelligent robotics | Robot kinematics, humanoids, sensorized grasping and motion planning |
 | Robotic additive manufacturing | Multi-axis printing, non-planar toolpaths and robot-based manufacturing |
 | Sensors and AI | Embedded sensing, tactile interfaces and motion classification |
-| Design optimization | Compliant mechanisms, topology optimization, prosthetics and exoskeletons |
+| Design optimization | Compliant mechanisms, topology optimization, and prosthetics |
 
 ## Featured project
 
@@ -23,11 +23,11 @@ I work at the intersection of robotics, mechanical engineering and artificial in
 
 Automated robotic manipulation with a repeatable Gazebo experiment, MoveIt 2 motion planning and a beginner-friendly workflow. The next steps are Braccio hardware integration and mobile robot navigation with the Yahboom ROSMASTER X3.
 
-## Tools and teaching
+## Tools 
 
-ROS 2 · MoveIt 2 · Gazebo · RViz · Nav2 · Python · Arduino · Robot kinematics · Robot programming
+ROS 2 · MoveIt 2 · Gazebo · RViz · Nav2 · Python · Arduino · Robot kinematics · Robot programming · IssacSim · MuJoCo · ML · AI
 
-I develop hands-on robotics exercises to help engineering students understand communication between ROS nodes, simulation, motion planning and the transition to physical robots.
+I develop hands-on robotics exercises to understand communication between ROS nodes, simulation, motion planning and the transition to physical robots.
 
 ## Research profiles
 
